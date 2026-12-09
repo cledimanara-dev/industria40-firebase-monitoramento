@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#181825"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:text="Controlo Ponte Rolante NXT"
+            android:textColor="#DCE0EB"
+            android:textSize="22sp"
+            android:textStyle="bold" />
+
+        <!-- CARD DE STATUS DA CONEXÃO -->
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="24dp"
+            app:cardBackgroundColor="#242536"
+            app:cardCornerRadius="12dp"
+            app:cardElevation="4dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:orientation="horizontal"
+                android:padding="16dp">
+
+                <View
+                    android:id="@+id/indicatorDot"
+                    android:layout_width="16dp"
+                    android:layout_height="16dp"
+                    android:layout_marginEnd="12dp"
+                    android:background="@android:color/holo_red_dark" />
+
+                <TextView
+                    android:id="@+id/tvStatus"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Aguardando conexão..."
+                    android:textColor="#EB5757"
+                    android:textSize="16sp"
+                    android:textStyle="bold" />
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <!-- GUINCHO (MOTOR A) -->
+        <Button
+            android:id="@+id/btnSubir"
+            android:layout_width="match_parent"
+            android:layout_height="58dp"
+            android:layout_marginBottom="10dp"
+            android:backgroundTint="#34384D"
+            android:text="▲ SUBIR (GUINCHO)"
+            android:textColor="#DCE0EB" />
+
+        <Button
+            android:id="@+id/btnDescer"
+            android:layout_width="match_parent"
+            android:layout_height="58dp"
+            android:layout_marginBottom="22dp"
+            android:backgroundTint="#34384D"
+            android:text="▼ DESCER (GUINCHO)"
+            android:textColor="#DCE0EB" />
+
+        <!-- CARRINHO (MOTOR B) -->
+        <Button
+            android:id="@+id/btnEsquerda"
+            android:layout_width="match_parent"
+            android:layout_height="58dp"
+            android:layout_marginBottom="10dp"
+            android:backgroundTint="#34384D"
+            android:text="◄ ESQUERDA (CARRINHO)"
+            android:textColor="#DCE0EB" />
+
+        <Button
+            android:id="@+id/btnDireita"
+            android:layout_width="match_parent"
+            android:layout_height="58dp"
+            android:layout_marginBottom="24dp"
+            android:backgroundTint="#34384D"
+            android:text="► DIREITA (CARRINHO)"
+            android:textColor="#DCE0EB" />
+
+        <!-- LOOP AUTOMÁTICO -->
+        <Button
+            android:id="@+id/btnLoop"
+            android:layout_width="match_parent"
+            android:layout_height="58dp"
+            android:layout_marginBottom="14dp"
+            android:backgroundTint="#34384D"
+            android:text="🔁 LOOP AUTOMÁTICO"
+            android:textColor="#DCE0EB" />
+
+        <!-- EMERGÊNCIA -->
+        <Button
+            android:id="@+id/btnEmergencia"
+            android:layout_width="match_parent"
+            android:layout_height="66dp"
+            android:backgroundTint="#EB5757"
+            android:text="█ PARAGEM DE EMERGÊNCIA"
+            android:textColor="#FFFFFF"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+    </LinearLayout>
+</ScrollView>
